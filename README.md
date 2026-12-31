@@ -1,6 +1,6 @@
 # Sotired Browser
 
-Navegador para Windows y Android en blanco y negro: bloquea anuncios y rastreadores, lleva música (en Windows) y se actualiza solo.
+Navegador para Windows y Android en blanco y negro: bloquea anuncios y rastreadores, lleva música y se actualiza solo.
 
 ## Descargar para Windows
 
